@@ -1,0 +1,6 @@
+nicegui==3.19.0
+psycopg[binary]==3.3.9
+PySide6-Essentials==6.8.3
+python-docx==1.2.0
+reportlab>=4.4,<5
+cryptography>=44,<48

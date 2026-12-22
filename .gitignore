@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# IDE and local files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+.nicegui/
+*.log
+
+# Local PostgreSQL data and credentials
+database.json
+credentials.json
+pgpass.conf
+.pgpass
+*.db
+*.sqlite*
+*.dump
+*.backup
+/pgdata/
+/postgresql/
+/portable/
+
+# Windows release artifacts and exports
+/runtime/
+*.exe
+*.dll
+*.pyd
+*.zip
+reload_projects*.csv
+
+# Local AI settings and credentials
+ai_settings.json
+api_key.txt
+
+# Private one-time owner installer and connection secrets
+owner_bootstrap.json
+OWNER_ACCESS.txt
+secure_settings.bin
+settings.key
+
+# Local connections, session keys and private exports
+web_secret.txt
+*.pem
+*.key
+*.pfx
+*.eml
+*.pgpass
+.pg_service.conf
+*.tmp
+*.bak
+pg_dump*
+RELOAD_report.*
+RELOAD_strategy.json
+reload_ai_analysis.json
+reload_expert_assessment.json
+/output/
+/video/
+/verification/
+.coverage
+htmlcov/
